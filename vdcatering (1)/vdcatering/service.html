@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VD Catering Services</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="service.css" />
+<link rel="stylesheet" href="footer.css" />
+<link rel="stylesheet" href="navbar.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+       <a href="index.html" class="logo">
+  <img src="assets/logo.png" alt="VD Catering Logo">
+  <span>CATERING</span>
+</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+
+      <div class="dropdown" id="pagesDropdown">
+        <a href="javascript:void(0)" class="dropdown-toggle" id="dropdownToggle">
+          Pages <span>▾</span>
+        </a>
+        <div class="dropdown-menu">
+          <a href="menu.html">Menu</a>
+          <a href="events.html">Events</a>
+          <a href="testimonial.html">Testimonials</a>
+        </div>
+      </div>
+
+      <a href="contact.html">Contact</a>
+    </nav>
+
+<!-- <a href="https://wa.me/919876543210?text=Hello%20VD%20Catering,%20I%20want%20to%20book%20your%20service" 
+   target="_blank"
+   class="nav-btn whatsapp-btn">
+  <i class="fab fa-whatsapp"></i>
+</a> -->
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">☰</button>  
+</div>
+</header>
+
+  <!-- HERO -->
+  <section class="services-hero">
+    <div class="services-hero-overlay"></div>
+
+    <div class="services-hero-shape shape-left"></div>
+    <div class="services-hero-shape shape-right"></div>
+
+ <div class="hero-video-wrapper">
+
+  <video class="hero-video-slide active" autoplay muted loop playsinline>
+    <source src="assets/video1.mp4" type="video/mp4">
+  </video>
+
+  <video class="hero-video-slide" autoplay muted loop playsinline>
+    <source src="assets/video2.mp4" type="video/mp4">
+  </video>
+
+  <video class="hero-video-slide" autoplay muted loop playsinline>
+    <source src="assets/video3.mp4" type="video/mp4">
+  </video>
+
+</div>
+
+    <div class="services-hero-content">
+      <span class="hero-badge">Traditional • Elegant • Memorable</span>
+      <h1>Our Catering Services</h1>
+      <!-- <p>
+        From weddings and receptions to poojas and family celebrations,
+        VD Catering delivers authentic taste, premium hospitality,
+        and beautifully arranged dining experiences.
+      </p>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <h3>500+</h3>
+          <span>Events Served</span>
+        </div>
+        <div class="hero-stat">
+          <h3>100%</h3>
+          <span>Fresh Quality</span>
+        </div>
+        <div class="hero-stat">
+          <h3>All Events</h3>
+          <span>Custom Menus</span>
+        </div>
+      </div>
+    </div> -->
+  </section>
+
+     <!-- SERVICES -->
+<section class="vd-services-section">
+
+  <div class="vd-services-container">
+
+    <!-- HEADING -->
+
+    <div class="vd-services-heading">
+
+      <span>OUR SERVICES</span>
+
+      <h2>
+        Premium Catering Services
+      </h2>
+
+      <p>
+        Traditional South Indian catering crafted with
+        authentic taste, elegant hospitality, and premium presentation.
+      </p>
+
+    </div>
+
+    <!-- SERVICES GRID -->
+
+    <div class="vd-services-grid">
+
+      <!-- CARD -->
+
+      <div class="vd-service-card">
+
+        <div class="vd-service-image">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="vd-service-content">
+
+          <div class="vd-service-icon">
+            <i class="fas fa-ring"></i>
+          </div>
+
+          <h3>Wedding Catering</h3>
+
+          <p>
+            Elegant traditional catering for weddings and grand celebrations.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="vd-service-card">
+
+        <div class="vd-service-image">
+          <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="vd-service-content">
+
+          <div class="vd-service-icon">
+            <i class="fas fa-house"></i>
+          </div>
+
+          <h3>House Functions</h3>
+
+          <p>
+            Premium food service for poojas and family gatherings.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="vd-service-card">
+
+        <div class="vd-service-image">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="vd-service-content">
+
+          <div class="vd-service-icon">
+            <i class="fas fa-cake-candles"></i>
+          </div>
+
+          <h3>Birthday Events</h3>
+
+          <p>
+            Memorable birthday catering with delicious food varieties.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+
+      <div class="vd-service-card">
+
+        <div class="vd-service-image">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="vd-service-content">
+
+          <div class="vd-service-icon">
+            <i class="fas fa-building"></i>
+          </div>
+
+          <h3>Corporate Catering</h3>
+
+          <p>
+            Professional catering setup for office events and meetings.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- SERVICES END  -->
+
+
+    
+
+    <!-- FOOD MARQUEE -->
+<section class="food-marquee">
+  <div class="section-container">
+
+    <h2 class="section-title">Our Delicious Varieties</h2>
+
+    <div class="marquee-wrapper">
+     <div class="marquee-track">
+
+  <div class="food-item">🍛 Meals</div>
+  <div class="food-item">🥘 Biryani</div>
+  <div class="food-item">🫓 Chapati</div>
+  <div class="food-item">🍲 Sambar</div>
+  <div class="food-item">🥗 Veg Curry</div>
+  <div class="food-item">🍜 Noodles</div>
+  <div class="food-item">🍨 Ice Cream</div>
+  <div class="food-item">🧁 Sweets</div>
+  <div class="food-item">🍩 Desserts</div>
+  <div class="food-item">🍹 Juice</div>
+
+  <div class="food-item">🍛 Meals</div>
+  <div class="food-item">🥘 Biryani</div>
+  <div class="food-item">🫓 Chapati</div>
+  <div class="food-item">🍲 Sambar</div>
+  <div class="food-item">🥗 Veg Curry</div>
+  <div class="food-item">🍜 Noodles</div>
+  <div class="food-item">🍨 Ice Cream</div>
+  <div class="food-item">🧁 Sweets</div>
+  <div class="food-item">🍩 Desserts</div>
+  <div class="food-item">🍹 Juice</div>
+
+</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =========================
+     LIVE FOOD COUNTERS SECTION
+========================= -->
+
+<section class="live-counter-section">
+
+  <div class="live-counter-container">
+
+    <div class="section-header">
+      <span class="section-tag">LIVE FOOD STATIONS</span>
+
+      <h2>Premium Live Catering Counters</h2>
+
+      <p>
+        Delight your guests with freshly prepared live food stations,
+        authentic flavors, and interactive dining experiences.
+      </p>
+    </div>
+
+    <div class="counter-grid">
+
+      <!-- CARD -->
+
+      <div class="counter-card">
+        <div class="counter-image">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=1200&auto=format&fit=crop" alt="">
+        </div>
+
+        <div class="counter-content">
+          <h3>Live Dosa Counter</h3>
+
+          <p>
+            Fresh crispy dosas prepared live with multiple chutneys and special varieties.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD -->
+
+      <div class="counter-card">
+        <div class="counter-image">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="">
+        </div>
+
+        <div class="counter-content">
+          <h3>Chaat Station</h3>
+
+          <p>
+            Delicious North & South Indian chaat items served hot and fresh.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD -->
+
+      <div class="counter-card">
+        <div class="counter-image">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop" alt="">
+        </div>
+
+        <div class="counter-content">
+          <h3>BBQ Grill</h3>
+
+          <p>
+            Premium grilled starters and smoky barbecue delights for guests.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD -->
+
+      <div class="counter-card">
+        <div class="counter-image">
+          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=1200&auto=format&fit=crop" alt="">
+        </div>
+
+        <div class="counter-content">
+          <h3>Juice & Mocktail Bar</h3>
+
+          <p>
+            Refreshing juices and mocktails crafted live with premium ingredients.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     PREMIUM BUFFET SHOWCASE
+========================= -->
+
+<section class="buffet-showcase-section">
+
+  <div class="buffet-container">
+
+    <div class="buffet-left">
+
+      <span class="section-tag">PREMIUM BUFFET</span>
+
+      <h2>
+        Elegant Buffet Presentation
+      </h2>
+
+      <p>
+        We create luxurious buffet arrangements with authentic South Indian
+        flavors, premium decoration, and professional hospitality that
+        impress every guest.
+      </p>
+
+      <div class="buffet-features">
+
+        <div class="buffet-feature">
+          ✔ Traditional Banana Leaf Service
+        </div>
+
+        <div class="buffet-feature">
+          ✔ Premium Food Decoration
+        </div>
+
+        <div class="buffet-feature">
+          ✔ Hygienic Cooking Standards
+        </div>
+
+        <div class="buffet-feature">
+          ✔ Luxury Dining Experience
+        </div>
+
+      </div>
+
+      <a href="#" class="buffet-btn">
+        Explore Menu
+      </a>
+
+    </div>
+
+    <!-- RIGHT IMAGES -->
+
+    <div class="buffet-right">
+
+      <div class="buffet-image large">
+        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=1200&auto=format&fit=crop" alt="">
+      </div>
+
+      <div class="buffet-small-grid">
+
+        <div class="buffet-image">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop" alt="">
+        </div>
+
+        <div class="buffet-image">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop" alt="">
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="vd-footer">
+
+  <!-- OVERLAY -->
+
+  <div class="vd-footer-overlay"></div>
+
+  <div class="vd-footer-container">
+
+    <!-- TOP -->
+
+    <div class="vd-footer-top">
+
+      <!-- BRAND -->
+
+      <div class="vd-footer-about">
+
+        <h2>
+          VD Catering
+        </h2>
+
+        <p>
+          Premium South Indian catering with
+          authentic taste, elegant hospitality,
+          and unforgettable dining experiences.
+        </p>
+
+        <!-- SOCIAL -->
+
+        <div class="vd-footer-social">
+
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- LINKS -->
+
+      <div class="vd-footer-links">
+
+        <h3>
+          Quick Links
+        </h3>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+
+      </div>
+
+      <!-- SERVICES -->
+
+      <div class="vd-footer-links">
+
+        <h3>
+          Our Services
+        </h3>
+
+        <a href="#">Wedding Catering</a>
+        <a href="#">Birthday Events</a>
+        <a href="#">House Functions</a>
+        <a href="#">Corporate Catering</a>
+        <a href="#">Reception Catering</a>
+
+      </div>
+
+      <!-- CONTACT -->
+
+      <div class="vd-footer-contact">
+
+        <h3>
+          Contact Us
+        </h3>
+
+        <p>
+          <i class="fas fa-location-dot"></i>
+          Madurai, Tamil Nadu
+        </p>
+
+        <p>
+          <i class="fas fa-phone"></i>
+          +91 98765 43210
+        </p>
+
+        <p>
+          <i class="fas fa-envelope"></i>
+          vdcatering@gmail.com
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="vd-footer-bottom">
+
+      <p>
+        © 2026 VD Catering. All Rights Reserved.
+      </p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+
+<script src="navbar.js"></script>
+<script>
+const heroVideos = document.querySelectorAll(".hero-video-slide");
+
+let currentVideo = 0;
+
+setInterval(() => {
+
+  heroVideos[currentVideo].classList.remove("active");
+
+  currentVideo = (currentVideo + 1) % heroVideos.length;
+
+  heroVideos[currentVideo].classList.add("active");
+
+}, 4000);
+</script>
+</body>
+</html>

@@ -1,0 +1,543 @@
+/* ================= FOOD THEMED GLOBAL BACKGROUND ================= */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #fffaf3 0%, #fff3e7 45%, #fffdf9 100%);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* keep all main content above background */
+body > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* main animated background */
+.food-bg-animation {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 170, 90, 0.22), transparent 24%),
+    radial-gradient(circle at 85% 12%, rgba(255, 120, 80, 0.18), transparent 20%),
+    radial-gradient(circle at 50% 85%, rgba(255, 210, 140, 0.22), transparent 26%),
+    linear-gradient(180deg, #fffaf3 0%, #fff3e7 45%, #fffdf9 100%);
+}
+
+/* ================= BLOBS ================= */
+
+.food-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.72;
+  animation: blobFloat 16s ease-in-out infinite alternate;
+}
+
+.blob-1 {
+  width: 320px;
+  height: 320px;
+  top: 2%;
+  left: -80px;
+  background: radial-gradient(circle, rgba(255, 150, 80, 0.52) 0%, rgba(255,150,80,0.10) 70%, transparent 100%);
+}
+
+.blob-2 {
+  width: 380px;
+  height: 380px;
+  top: 30%;
+  right: -100px;
+  background: radial-gradient(circle, rgba(255, 195, 120, 0.48) 0%, rgba(255,195,120,0.10) 70%, transparent 100%);
+  animation-duration: 20s;
+}
+
+.blob-3 {
+  width: 260px;
+  height: 260px;
+  bottom: 8%;
+  left: 18%;
+  background: radial-gradient(circle, rgba(255, 120, 90, 0.38) 0%, rgba(255,120,90,0.08) 70%, transparent 100%);
+  animation-duration: 18s;
+}
+
+/* ================= LEAVES ================= */
+
+.leaf {
+  position: absolute;
+  width: 90px;
+  height: 48px;
+  background: linear-gradient(135deg, rgba(54, 132, 76, 0.18), rgba(91, 170, 96, 0.08));
+  border-radius: 100% 0 100% 0;
+  box-shadow: inset 0 0 0 1px rgba(67, 120, 54, 0.10);
+  animation: leafDrift 14s ease-in-out infinite alternate;
+}
+
+.leaf::before {
+  content: "";
+  position: absolute;
+  left: 44px;
+  top: 4px;
+  width: 2px;
+  height: 38px;
+  background: rgba(52, 104, 60, 0.22);
+  transform: rotate(20deg);
+  border-radius: 10px;
+}
+
+.leaf-1 {
+  top: 12%;
+  right: 12%;
+  transform: rotate(-22deg);
+}
+
+.leaf-2 {
+  bottom: 16%;
+  left: 8%;
+  transform: rotate(18deg);
+  animation-duration: 17s;
+}
+
+.leaf-3 {
+  top: 58%;
+  right: 5%;
+  transform: rotate(8deg) scale(0.9);
+  animation-duration: 19s;
+}
+
+.leaf-4 {
+  top: 78%;
+  left: 70%;
+  transform: rotate(-32deg) scale(0.8);
+  animation-duration: 15s;
+}
+
+/* ================= CUTLERY ================= */
+
+.cutlery {
+  position: absolute;
+  opacity: 0.16;
+  animation: cutleryFloat 18s ease-in-out infinite alternate;
+}
+
+.spoon,
+.fork {
+  width: 18px;
+  height: 130px;
+  background: linear-gradient(180deg, rgba(120, 90, 70, 0.16), rgba(160, 130, 100, 0.06));
+  border-radius: 20px;
+}
+
+.spoon::before {
+  content: "";
+  position: absolute;
+  top: -28px;
+  left: -9px;
+  width: 36px;
+  height: 42px;
+  background: linear-gradient(180deg, rgba(120, 90, 70, 0.18), rgba(160, 130, 100, 0.08));
+  border-radius: 50% 50% 48% 48%;
+}
+
+.fork::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: 0;
+  width: 18px;
+  height: 34px;
+  background: linear-gradient(180deg, rgba(120, 90, 70, 0.18), rgba(160, 130, 100, 0.08));
+  border-radius: 8px 8px 3px 3px;
+}
+
+.fork::after {
+  content: "";
+  position: absolute;
+  top: -34px;
+  left: 2px;
+  width: 14px;
+  height: 10px;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 0,
+      transparent 1px,
+      rgba(120, 90, 70, 0.18) 1px,
+      rgba(120, 90, 70, 0.18) 3px,
+      transparent 3px,
+      transparent 5px,
+      rgba(120, 90, 70, 0.18) 5px,
+      rgba(120, 90, 70, 0.18) 7px,
+      transparent 7px,
+      transparent 9px,
+      rgba(120, 90, 70, 0.18) 9px,
+      rgba(120, 90, 70, 0.18) 11px,
+      transparent 11px
+    );
+}
+
+.spoon-1 {
+  top: 18%;
+  left: 6%;
+  transform: rotate(-18deg);
+}
+
+.fork-1 {
+  bottom: 12%;
+  right: 10%;
+  transform: rotate(16deg);
+  animation-duration: 21s;
+}
+
+.spoon-2 {
+  top: 62%;
+  left: 82%;
+  transform: rotate(28deg) scale(0.9);
+  animation-duration: 16s;
+}
+
+/* ================= STEAM ================= */
+
+.steam {
+  position: absolute;
+  width: 24px;
+  height: 110px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.32);
+  border-color: rgba(255,255,255,0.26) transparent transparent transparent;
+  filter: blur(1px);
+  opacity: 0.42;
+  animation: steamRise 7s ease-in-out infinite;
+}
+
+.steam-1 {
+  bottom: 8%;
+  left: 20%;
+}
+
+.steam-2 {
+  bottom: 10%;
+  left: 24%;
+  animation-delay: 1s;
+}
+
+.steam-3 {
+  bottom: 7%;
+  right: 18%;
+  animation-delay: 2s;
+}
+
+.steam-4 {
+  bottom: 9%;
+  right: 22%;
+  animation-delay: 0.5s;
+}
+
+.steam-5 {
+  top: 28%;
+  left: 48%;
+  animation-delay: 1.5s;
+  opacity: 0.24;
+}
+
+/* ================= PARTICLES ================= */
+
+.food-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 0 18px rgba(255, 180, 110, 0.22);
+  animation: particleMove linear infinite;
+}
+
+.p1 {
+  width: 8px;
+  height: 8px;
+  left: 10%;
+  top: 100%;
+  animation-duration: 18s;
+}
+
+.p2 {
+  width: 10px;
+  height: 10px;
+  left: 28%;
+  top: 95%;
+  animation-duration: 21s;
+  animation-delay: 2s;
+}
+
+.p3 {
+  width: 6px;
+  height: 6px;
+  left: 55%;
+  top: 100%;
+  animation-duration: 17s;
+  animation-delay: 1s;
+}
+
+.p4 {
+  width: 9px;
+  height: 9px;
+  left: 72%;
+  top: 98%;
+  animation-duration: 23s;
+  animation-delay: 4s;
+}
+
+.p5 {
+  width: 11px;
+  height: 11px;
+  left: 88%;
+  top: 100%;
+  animation-duration: 20s;
+  animation-delay: 3s;
+}
+
+/* ================= KEYFRAMES ================= */
+
+@keyframes blobFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(40px, 35px) scale(1.06);
+  }
+  100% {
+    transform: translate(-10px, 75px) scale(0.95);
+  }
+}
+
+@keyframes leafDrift {
+  0% {
+    transform: translateY(0) rotate(-20deg);
+  }
+  50% {
+    transform: translateY(-16px) translateX(10px) rotate(-10deg);
+  }
+  100% {
+    transform: translateY(10px) translateX(-6px) rotate(-26deg);
+  }
+}
+
+@keyframes cutleryFloat {
+  0% {
+    transform: translateY(0) rotate(-16deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(-10deg);
+  }
+  100% {
+    transform: translateY(14px) rotate(-22deg);
+  }
+}
+
+@keyframes steamRise {
+  0% {
+    transform: translateY(0) scale(0.9);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateY(-35px) translateX(6px) scale(1);
+    opacity: 0.42;
+  }
+  100% {
+    transform: translateY(-85px) translateX(-8px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes particleMove {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(-45vh) translateX(14px);
+    opacity: 0.58;
+  }
+  100% {
+    transform: translateY(-105vh) translateX(-10px);
+    opacity: 0;
+  }
+}
+
+/* ================= SECTION SAFETY ================= */
+
+section,
+header,
+footer,
+.navbar,
+.hero,
+.about,
+.services,
+.gallery,
+.contact,
+.features,
+.food-marquee,
+.site-footer {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= SECTION VISIBILITY FIX ================= */
+/* this is the important part that makes the background visible */
+
+.services,
+.features,
+.gallery,
+.food-marquee {
+  background: rgba(255, 255, 255, 0.46);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.section-container,
+.features-container,
+.gallery-wrapper,
+.marquee-wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+/* optional card polish */
+.service-card,
+.feature-card,
+.stat-box,
+.food-item {
+  position: relative;
+  z-index: 2;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+  .leaf,
+  .cutlery {
+    opacity: 0.08;
+    transform: scale(0.8);
+  }
+
+  .food-blob {
+    filter: blur(60px);
+    opacity: 0.38;
+  }
+
+  .steam {
+    opacity: 0.24;
+  }
+
+  .services,
+  .features,
+  .gallery,
+  .food-marquee {
+    background: rgba(255, 255, 255, 0.34);
+  }
+}
+
+@media (max-width: 576px) {
+  .leaf-3,
+  .leaf-4,
+  .spoon-2,
+  .steam-5 {
+    display: none;
+  }
+
+  .food-particle {
+    opacity: 0.45;
+  }
+}
+.signature-animated-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+
+  margin-top: 22px;
+
+  text-align: center;
+}
+
+.signature-animated-text span {
+  display: block;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.7;
+
+  color: #ffd38a;
+
+  opacity: 0;
+  transform: translateY(35px);
+
+  animation: goldenTextReveal 0.8s ease forwards;
+}
+
+.signature-animated-text span:nth-child(1) {
+  animation-delay: 1.2s;
+}
+
+.signature-animated-text span:nth-child(2) {
+  animation-delay: 1.6s;
+}
+
+.signature-animated-text span:nth-child(3) {
+  animation-delay: 2s;
+}
+
+@keyframes goldenTextReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(35px);
+    filter: blur(8px);
+    letter-spacing: 3px;
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+    letter-spacing: 0.5px;
+  }
+}
+/* TEXT ANIMATION */
+.animated-text {
+  opacity: 0;
+  transform: translateY(28px);
+  animation: softTextReveal 0.8s ease forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.delay-2 {
+  animation-delay: 0.6s;
+}
+
+.delay-3 {
+  animation-delay: 0.9s;
+}
+
+@keyframes softTextReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+    filter: blur(8px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}

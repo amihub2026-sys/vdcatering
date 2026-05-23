@@ -1,0 +1,138 @@
+/* ================= SIMPLE CLEAN FOOTER ================= */
+
+.site-footer {
+  background: linear-gradient(180deg, #f8f4ed, #f4efe7);
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  margin-top: 0;
+}
+
+.footer-inner {
+  width: 90%;
+  max-width: 1280px;
+  margin: auto;
+  padding: 18px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-brand h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2b2018;
+  margin-bottom: 4px;
+}
+
+.footer-brand span {
+  color: #b9912f;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #6d5b4f;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+
+.footer-btn.whatsapp-btn {
+  background: #25d366;
+  box-shadow: 0 8px 18px rgba(37, 211, 102, 0.18);
+}
+
+.footer-btn.whatsapp-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 211, 102, 0.24);
+}
+
+.footer-btn.call-btn {
+  background: #b9912f;
+  box-shadow: 0 8px 18px rgba(185, 145, 47, 0.18);
+}
+
+.footer-btn.call-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(185, 145, 47, 0.24);
+}
+
+.footer-copy {
+  text-align: center;
+  font-size: 13px;
+  padding: 10px 16px 16px;
+  color: #8b7a6c;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .footer-brand h3 {
+    font-size: 18px;
+  }
+
+  .footer-brand p {
+    font-size: 13px;
+  }
+
+  .footer-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+/* ================= SOCIAL ICON COLORS ================= */
+
+/* Instagram */
+.footer-btn.insta-btn {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  box-shadow: 0 8px 18px rgba(220, 39, 67, 0.18);
+}
+
+.footer-btn.insta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(220, 39, 67, 0.25);
+}
+
+/* Facebook */
+.footer-btn.fb-btn {
+  background: #1877f2;
+  box-shadow: 0 8px 18px rgba(24, 119, 242, 0.18);
+}
+
+.footer-btn.fb-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(24, 119, 242, 0.25);
+}
+
+/* YouTube */
+.footer-btn.yt-btn {
+  background: #ff0000;
+  box-shadow: 0 8px 18px rgba(255, 0, 0, 0.18);
+}
+
+.footer-btn.yt-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(255, 0, 0, 0.25);
+}
